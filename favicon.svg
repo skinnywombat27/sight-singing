@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="First Note music note icon">
+  <rect width="180" height="180" rx="38" fill="#f8f5ec"/>
+  <g fill="#235444" stroke="#235444" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="76" cy="125" rx="27" ry="17" transform="rotate(-22 76 125)" stroke="none"/>
+    <path d="M99 121V46c0-4 3-7 7-8l43-10v17l-34 8v65z" stroke="none"/>
+    <path d="M105 42c23-3 39 4 43 20 3 12-3 25-18 33 7-12 3-21-6-25-7-3-14-3-24-1z" stroke="none"/>
+  </g>
+</svg>
